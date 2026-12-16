@@ -41,8 +41,9 @@ import tempfile
 from concurrent.futures import ProcessPoolExecutor
 
 VARIANT_WIDTHS = (480, 800, 1600)
-IMAGE_EXT = (".jpg", ".jpeg", ".gif", ".png", ".bmp", ".tif", ".tiff", ".tga", ".psd", ".pcx", ".webp")
+IMAGE_EXT = (".jpg", ".jpeg", ".jpe", ".gif", ".png", ".bmp", ".dib", ".ico", ".tif", ".tiff", ".tga", ".psd", ".pcx", ".webp")
 VIDEO_EXT = (".mov", ".avi", ".mpg", ".mpeg", ".wmv", ".flv", ".m4v", ".mp4")
+NOT_IMAGE_EXT = (".mid", ".midi", ".htm", ".html", ".asp", ".txt", ".doc", ".zip", ".swf", ".fla", ".par", ".frm", ".pov", ".inc", ".exe", ".com")
 
 
 def variant_widths(width):
@@ -52,11 +53,12 @@ def variant_widths(width):
 
 
 def is_image(key, src=None):
-    """An image by its extension, or an extension-less file (old DOS saves) that Pillow can open."""
+    """An image by its extension, or a file with no or another extension (old DOS saves, browser cache
+    files, POV-Ray .pot images) that Pillow can open. Video, music and known text files are never images."""
     ext = os.path.splitext(key.rsplit("/", 1)[-1])[1].lower()
     if ext in IMAGE_EXT:
         return True
-    if ext or not src:
+    if not src or ext in VIDEO_EXT or ext in NOT_IMAGE_EXT:
         return False
     try:
         from PIL import Image

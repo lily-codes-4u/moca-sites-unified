@@ -268,8 +268,11 @@ section	group	label	kind	source	width	height	bytes	caption
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1102HR.GIF	2048	1536	349106	
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1103HR.GIF	2048	1536	346506	
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1104HR.GIF	2048	1536	488249	
+1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1105HR.GIF	2048	1536	522788	
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1106HR.GIF	2048	1536	1512143	
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1107HR.GIF	2048	1536	294723	
+1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1108HR.GIF	2048	1536	502068	
+1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1110HR.GIF	2048	1536	346461	
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1111HR.GIF	2048	1536	1028055	
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1112HR.GIF	2048	1536	410519	
 1995	fract 28	Fractals, set 28	image	1995/FRACT28/FR1113HR.GIF	2048	1536	803504	
@@ -542,7 +545,9 @@ section	group	label	kind	source	width	height	bytes	caption
 1995	s object scans	Object scans	image	1995/OBJSCAN 2/DUTCHDOL.GIF	762	768	454438	
 1995	s object scans	Object scans	image	1995/OBJSCAN 2/FRT_BSKT.JPG	3060	3420	907368	
 1995	s object scans	Object scans	image	1995/OBJSCAN 2/FRUTE01.BMP	2499	1836	13770056	
+1995	s object scans	Object scans	image	1995/OBJSCAN 2/IVYLEAF.CDR.png	1632	1056	1074000	
 1995	s object scans	Object scans	image	1995/OBJSCAN 2/IVYLEAF.TGA	1024	768	266656	
+1995	s object scans	Object scans	image	1995/OBJSCAN 2/WEIGHT.CDR.png	1632	1056	1122889	
 1995	s object scans	Object scans	image	1995/OBJSCAN 2/WEIGHT.GIF	1024	768	407711	
 1995	s object scans	Object scans	image	1995/OBJSCAN/BASKBOTM.GIF	1021	768	797988	
 1995	s object scans	Object scans	image	1995/OBJSCAN/DOORKNOB.GIF	1024	761	426131	
@@ -580,6 +585,7 @@ section	group	label	kind	source	width	height	bytes	caption
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/DA2_MIR2.GIF	1024	761	578148	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/DA2_MIRR.GIF	1024	761	569110	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/DA_MIRR.GIF	1024	768	589309	
+1995	s portraits	Portraits	image	1995/v2/PORTRAIT/DA_MIRR1.CDR.png	1632	1056	2044628	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/DA_MIRR5.GIF	2048	1536	1566511	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/DASCAN.BMP	1753	1275	6706556	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/GLO.GIF	1016	750	283033	
@@ -597,6 +603,7 @@ section	group	label	kind	source	width	height	bytes	caption
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/KENNY.GIF	1023	763	528063	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/LAUR_GAL.GIF	2548	2274	4633513	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/NARCIS.GIF	640	458	88033	
+1995	s portraits	Portraits	image	1995/v2/PORTRAIT/NARCIS3.CDR.png	1632	1056	2891336	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/NAT_GOB.GIF	2360	1749	3119510	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/NG.GIF	1024	707	360764	
 1995	s portraits	Portraits	image	1995/v2/PORTRAIT/NG1.GIF	1024	707	367174	
@@ -4719,6 +4726,7 @@ section	group	label	kind	source	width	height	bytes	caption
 1999	s cover designs	Cover designs	image	1999/mhhcover/mhhcover.BMP	468	684	321192	
 1999	s cover designs	Cover designs	image	1999/mhhcover/mhhcover.jpg	468	684	494318	
 1999	s cover designs	Cover designs	image	1999/mhhcover/mhhcover.psd	468	684	1221505	
+1999	s unfiled works	Unfiled works	image	1999/bb08_10d.jpg	1600	1200	3979590	
 1999	s unfiled works	Unfiled works	image	1999/Fr1396hr.gif	2048	1536	1847122	
 1999	s unfiled works	Unfiled works	image	1999/mhhcov11.JPG	1050	1525	1916038	
 1999	s unfiled works	Unfiled works	image	1999/mhhcov12.JPG	1050	1525	1811651	
@@ -8102,6 +8110,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2001	s january 2001	January 2001	image	2001/jan01/ud0006.jpg	480	360	34365	
 2001	s january 2001	January 2001	image	2001/jan01/ud0007.jpg	480	360	30773	
 2001	s january 2001	January 2001	image	2001/jan01/ud0011.jpg	480	360	27851	
+2001	s january 2001	January 2001	image	2001/jan01/ud0013.jpg	480	360	26464	
 2001	s january 2001	January 2001	image	2001/jan01/ud0014.jpg	480	360	23400	
 2001	s january 2001	January 2001	image	2001/jan01/ud0017.jpg	480	360	26420	
 2001	s january 2001	January 2001	image	2001/jan01/ud0018.jpg	480	360	19761	
@@ -8116,7 +8125,9 @@ section	group	label	kind	source	width	height	bytes	caption
 2001	s march 2001	March 2001	image	2001/mar01/ud0050.jpg	480	360	48557	
 2001	s march 2001	March 2001	image	2001/mar01/ud0053.jpg	480	360	26624	
 2001	s may 2001	May 2001	image	2001/may01/johnson.gif	360	270	588028	
+2001	s may 2001	May 2001	image	2001/may01/ud0099.jpg	480	360	38814	
 2001	s may 2001	May 2001	image	2001/may01/ud0118.jpg	480	360	36551	
+2001	s may 2001	May 2001	image	2001/may01/windb01.gif	480	360	2212488	
 2001	s may 2001	May 2001	image	2001/may01/windc01.gif	480	360	1226096	
 2001	s photo art	Photo art	image	2001/photoart/lisa.jpg	1800	1200	1289433	
 2001	s photo art	Photo art	image	2001/photoart/selectiontaxi copy.jpg	1800	1200	2694679	
@@ -8189,6 +8200,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/57bainhr.jpg	2048	1536	4868140	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/57carrhrvar.jpg	2048	1536	2804931	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/57dea3hr.jpg	2048	1536	4625536	
+2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/57worrhr.jpg	2048	1536	5444790	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/60clanhr.jpg	2048	1536	3844565	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/60rosehr.jpg	2048	1536	3394108	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/61adamhr.jpg	2048	1536	2890357	
@@ -8198,18 +8210,23 @@ section	group	label	kind	source	width	height	bytes	caption
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/61reishr.jpg	2048	1536	3708684	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/61rosehr.jpg	2048	1536	2638253	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/62gaudhr.jpg	2048	1536	3418751	
+2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/62sadlhr.jpg	2048	1536	3392831	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/62subbhr.jpg	2048	1536	6020593	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/62subbhr1.jpg	2048	1536	5786307	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/62yehihr.jpg	2048	1536	4735096	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/63bellhr.jpg	2048	1536	3748945	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/63hammhr.jpg	2048	1536	4096586	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/63woeshr.jpg	2048	1536	3748722	
+2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/64hug3hr.jpg	2048	1536	3925107	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/64hug4hr.jpg	2048	1536	3285464	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/65knishr.jpg	2048	1536	3988221	
+2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/65ngolhr.jpg	1536	2048	3842576	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/65ngolhr1.jpg	1536	2048	2800381	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/65sellhr2.jpg	2048	1536	4388150	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/65stonhr.jpg	2048	1536	3620432	
+2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/65wollhr.jpg	2048	1536	5071795	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/66archhr.jpg	2048	1536	1871691	
+2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/66smilhr.jpg	2048	1536	4728723	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/67mor3hr.jpg	2048	1536	5803052	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/68flathr.jpg	2048	1536	3525593	
 2001	udraw 2048	U-DRAW 2048	image	2001/ud2048/69mccohr.jpg	2048	1536	1906078	
@@ -8288,6 +8305,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2001	udraw 2050	U-DRAW 2050	image	2001/udraw2050/87hansenjo_var1.jpg	2048	1536	2673717	
 2001	udraw 2050	U-DRAW 2050	image	2001/udraw2050/87manderle.jpg	2048	1536	3153469	
 2001	udraw 2050	U-DRAW 2050	image	2001/udraw2050/88berryjac.jpg	2048	1536	4127369	
+2001	udraw 2050	U-DRAW 2050	image	2001/udraw2050/88glennonc.jpg	2048	1536	4279263	
 2001	udraw 2050	U-DRAW 2050	image	2001/udraw2050/88ostroff4.jpg	2048	1536	3556195	
 2001	udraw 2050	U-DRAW 2050	image	2001/udraw2050/89ostroffa.jpg	2048	1536	2463548	
 2001	udraw 2050	U-DRAW 2050	image	2001/udraw2050/89stevens1.jpg	2048	1536	4907314	
@@ -8311,6 +8329,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2001	udraw 2051	U-DRAW 2051	image	2001/udraw2051/94boschaa1.jpg	2048	1536	4410231	
 2001	udraw 2051	U-DRAW 2051	image	2001/udraw2051/94boschaa2.jpg	2048	1536	4434432	
 2001	udraw 2051	U-DRAW 2051	image	2001/udraw2051/94durfeet1.jpg	2048	1536	2813034	
+2001	udraw 2051	U-DRAW 2051	image	2001/udraw2051/94jill.jpg	2048	1536	2080299	
 2001	udraw 2051	U-DRAW 2051	image	2001/udraw2051/94malmberg.jpg	2048	1536	3882348	
 2001	udraw 2051	U-DRAW 2051	image	2001/udraw2051/94murphyca.jpg	2048	1536	2674401	
 2001	udraw 2051	U-DRAW 2051	image	2001/udraw2051/94nurverb4.jpg	2048	1536	2143870	
@@ -8335,6 +8354,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2001	udraw 2052	U-DRAW 2052	image	2001/ud2052/96dudleyli.jpg	2048	1536	2549022	
 2001	udraw 2052	U-DRAW 2052	image	2001/ud2052/96pankacin.jpg	2048	1536	4140335	
 2001	udraw 2052	U-DRAW 2052	image	2001/ud2052/96stefani1_var.jpg	2048	1536	3119048	
+2001	udraw 2052	U-DRAW 2052	image	2001/ud2052/97adamsro1.jpg	2048	1536	2295031	
 2001	udraw 2052	U-DRAW 2052	image	2001/ud2052/98maryann5.jpg	2048	1536	2504312	
 2001	udraw 2052	U-DRAW 2052	image	2001/ud2052/99aristaa.jpg	2048	1536	3422772	
 2001	udraw 2052	U-DRAW 2052	image	2001/ud2052/99ashford4.jpg	2048	1536	2763572	
@@ -8437,6 +8457,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2003	s set 138	Set 138	image	2003/138_10.jpg	2048	1536	3545638	
 2003	s set 138	Set 138	image	2003/138_11.jpg	2048	1536	2356240	
 2003	s set 138	Set 138	image	2003/138_11a.jpg	2048	1536	2436003	
+2003	s set 138	Set 138	image	2003/138_12.jpg	2048	1536	3213924	
 2003	s set 138	Set 138	image	2003/138_13.jpg	2048	1536	2058270	
 2003	s set 138	Set 138	image	2003/138_14.jpg	2048	1536	1901572	
 2003	s set 138	Set 138	image	2003/138_15.jpg	2048	1536	2675484	
@@ -8479,6 +8500,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2003	s set 145, december 2003	Set 145, December 2003	image	2003/145_dec03/overheaddoor2.psd	2048	1536	8483178	
 2004	s beastie series	Beastie Series	image	2004/beastie/beastie04.jpg	480	360	30186	Beastie Series No. 04 (of 20)
 2004	s beastie series	Beastie Series	image	2004/beastie/beastie15.jpg	480	360	44048	Beastie Series No. 15 (of 20)
+2004	s beastie series	Beastie Series	image	2004/beastie/fraclogo.jpg	500	60	6112	
 2004	s renee series	Renee Series	image	2004/renee/renee01.psd	2048	1536	9162823	
 2004	s renee series	Renee Series	image	2004/renee/renee01a.psd	2048	1536	9212281	
 2004	s renee series	Renee Series	image	2004/renee/renee01b.psd	2048	1536	9406050	
@@ -8513,16 +8535,27 @@ section	group	label	kind	source	width	height	bytes	caption
 2004	s renee series	Renee Series	image	2004/renee/renee18a.psd	2048	1536	8742397	
 2004	s renee series	Renee Series	image	2004/renee/renee18b.psd	2048	1536	9424770	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_01.jpg	2048	1536	3692874	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_04.jpg	2048	1536	3421818	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_05.jpg	2048	1536	2017085	Lake Series No. 05 (of 20)
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_06.jpg	2048	1536	3053838	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_08.jpg	2048	1536	3653877	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_09.jpg	2048	1536	3791816	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_10.jpg	2048	1536	3697618	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_11.jpg	2048	1536	2682187	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_12.jpg	2048	1536	4280570	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_13.jpg	2048	1536	2089450	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_14b.jpg	2048	1536	2717850	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_15.jpg	2048	1536	2417311	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_16.jpg	2048	1536	3020656	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_17.jpg	2048	1536	2796612	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_18.jpg	2048	1536	3404020	Lake Series No. 18 (of 20)
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_19.jpg	2048	1536	3893155	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_21.jpg	2048	1536	2313791	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_22.jpg	2048	1536	3119840	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_23.jpg	2048	1536	3426322	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_24.jpg	2048	1536	5294077	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_25.jpg	2048	1536	3641066	
+2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_27.jpg	2048	1536	4314991	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_28.jpg	2480	1860	5741730	
 2004	s set 146, january 2004	Set 146, January 2004	image	2004/146_jan04/146_29.jpg	2048	1536	3874156	
 2004	s set 147, february 2004	Set 147, February 2004	image	2004/147_feb04/147_01.jpg	2048	1536	3118185	
@@ -8543,6 +8576,7 @@ section	group	label	kind	source	width	height	bytes	caption
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_01.jpg	2048	1536	4886485	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_02.jpg	2048	1536	3229210	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_05.jpg	2048	1536	3986924	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_06.jpg	2048	1536	1338595	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_08.jpg	2048	1536	3642327	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_09.jpg	2048	1536	5082064	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_10.jpg	2048	1536	3317072	
@@ -8554,22 +8588,32 @@ section	group	label	kind	source	width	height	bytes	caption
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_14.jpg	2048	1536	1677717	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_15.jpg	2048	1536	2231540	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_15a.jpg	2048	1536	1646208	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_15b.jpg	2048	1536	3005188	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_16.jpg	2048	1536	2609758	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_17.jpg	2048	1536	1030498	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_18.jpg	2048	1536	2684042	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_19.jpg	2048	1536	1472688	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_20.jpg	2048	1536	2870564	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_21.jpg	2048	1536	2319861	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_22.jpg	2048	1536	3319327	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_23.jpg	2048	1536	2959233	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_24.jpg	2048	1536	3939353	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_25.jpg	2048	1536	3179365	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_26.jpg	2048	1536	3226307	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_28.jpg	2048	1536	2191574	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_29.jpg	2048	1536	3044889	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_30.jpg	2048	1536	2375301	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_31.jpg	2048	1536	1181360	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_32.jpg	2048	1536	1201046	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_33a.jpg	2048	1536	1938481	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_34.jpg	2048	1536	2526468	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_35.jpg	2048	1536	3235080	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_36.jpg	2048	1536	2068396	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_37.jpg	2048	1536	2342500	
 2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_37a.jpg	2048	1536	2463159	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_38.jpg	2048	1536	2940157	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_39.jpg	2048	1536	2331652	
+2004	s set 148, march 2004	Set 148, March 2004	image	2004/148_mar04/148_40.jpg	2048	1536	2746164	
 2004	s stout series	Stout Series	image	2004/stout/stout01.psd	2048	1536	7408271	
 2004	s stout series	Stout Series	image	2004/stout/stout02.psd	2048	1536	8561127	
 2004	s stout series	Stout Series	image	2004/stout/stout02a.psd	2048	1536	8457823	
@@ -9153,6 +9197,203 @@ disks	disk 53	Disk 53	image	3.5 inch disks 1994/3.5 inch floppies/Disk 53/CONDOM
 disks	disk 53	Disk 53	image	3.5 inch disks 1994/3.5 inch floppies/Disk 53/CONDOM8.GIF	1024	768	32970	
 disks	disk 53	Disk 53	image	3.5 inch disks 1994/3.5 inch floppies/Disk 53/CONDOM9.GIF	1024	768	32970	
 disks	s unfiled works	Unfiled works	image	3.5 inch disks 1994/3DMAND37.GIF	1024	768	507387	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/IMS/CAT.GIF	1024	768	192366	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/ACRY-S.GIF	1024	768	344472	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/ANCMETA2.GIF	1024	768	147290	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/ANCMETA2.JPG	360	270	10973	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/ARACHNA.GIF	1024	768	171087	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/BURBS.GIF	1024	768	671470	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/BURBS.JPG	360	270	40595	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/CIRC5.GIF	800	600	80762	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/DANCER.GIF	1024	768	204905	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/DANCER.JPG	360	270	12461	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/DORM2.GIF	800	600	219083	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/DRAG7.GIF	640	480	175163	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/DRAG7.JPG	360	270	14585	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/DUMP1.GIF	640	480	185333	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/INVOKE-S.GIF	640	480	83107	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/JACK6.GIF	800	600	227069	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/MOCALOGO.JPG	580	80	7377	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/MORIMPRB.GIF	1024	768	194918	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/MORIMPRB.JPG	360	270	18872	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/PHOON.GIF	640	480	207618	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/PHOON.JPG	360	270	17192	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/SLGHTURB.GIF	1024	768	240493	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/ST3A.GIF	1024	768	575273	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/SUMO4.GIF	640	480	152640	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/WOILD6.GIF	640	480	212017	
+exhibits	x 1995	MOCA exhibits, 1995	image	1995/MOCA/WOILD6.JPG	360	270	17553	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98/GALLTXT2.JPG	580	200	8902	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98/GIF/ARES.GIF	160	120	106962	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98/GIF/METACOLD.GIF	1024	768	285582	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98/GIF/STARFSH1.GIF	80	60	71571	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/HEAD98B.JPG	580	200	16839	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/JAX/2REALMS.JPG	600	420	92694	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/JAX/ELEMEN.JPG	600	428	79146	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/JAX/EMANAT.JPG	600	410	84560	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/JAX/EMERGE.JPG	600	410	78240	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/JAX/ORIGIN5.JPG	600	400	79754	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/JAX/PIXELP.JPG	600	480	69192	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/JAX/TRANSM.JPG	600	480	88572	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/MOCASCEN.JPG	1024	768	189691	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/PINWHLSC.JPG	300	425	116174	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/MOCA98A/SEASTONE.JPG	640	640	66026	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/1GJDG71I.JPG	1024	768	268275	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/1SG6012.JPG	1024	768	299899	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/CRYSTLJ.GIF	1024	768	276002	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/ECLIPSE.GIF	1024	768	106838	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/FERNJ1.GIF	1024	768	344540	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/FERNJ2.GIF	1024	768	327680	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/FLEURLIS.GIF	1024	768	267802	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/GC30346.JPG	1024	768	409352	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/GRANDEBR.GIF	1024	768	409245	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/GREATMAM.GIF	1024	768	105842	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/ICE_HALL.GIF	1024	768	306002	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/MANFLOWR.GIF	1024	768	662195	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/NESSIE.GIF	1024	768	268461	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/NEXSQR2.GIF	1024	768	210958	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/NITEBRDS.GIF	1024	768	71754	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG90308A.JPG	1024	768	230780	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0201.GIF	1024	768	718337	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0203.GIF	1024	768	33439	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0206.GIF	1024	768	305918	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0207.GIF	1024	768	425061	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0210.GIF	1024	768	43230	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0212.GIF	1024	768	205155	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0214.GIF	1024	768	572841	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0215.GIF	1024	768	221031	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0217.GIF	1024	768	278400	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0301.GIF	1024	768	100781	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0302.GIF	1024	768	100781	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0303.GIF	1024	768	299189	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0304.GIF	1024	768	750436	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0305.GIF	1024	768	233663	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0306.GIF	1024	768	85662	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0307.GIF	1024	768	350710	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0309.GIF	1024	768	815792	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0402.GIF	1024	768	316252	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0601.GIF	1024	768	208080	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0603.GIF	1024	768	420592	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0604.GIF	1024	768	355542	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0605.GIF	1024	768	513473	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0606.GIF	1024	768	233719	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0608.GIF	1024	768	191295	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0609.GIF	1024	768	512842	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0701.GIF	1024	768	187445	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0702.GIF	1024	768	438255	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0703.GIF	1024	768	486176	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0802.GIF	1024	768	616335	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0803.GIF	1024	768	570438	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0804.GIF	1024	768	607019	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0805.GIF	1024	768	669658	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0806.GIF	1024	768	532600	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG9_0807.GIF	1024	768	496204	
+exhibits	x 1998	MOCA web exhibits, 1998	image	3.5 inch disks 1994/disk 5/SYLVIE/SG_6011.JPG	1024	768	401167	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3010.GIF	480	360	83066	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3074.GIF	480	360	61472	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3075.GIF	480	360	73107	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3076.GIF	480	360	82187	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3077.GIF	480	360	73872	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3078.GIF	480	360	88283	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3079.GIF	480	360	65421	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3080.GIF	480	360	83956	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3081.GIF	480	360	76937	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3082.GIF	480	360	99038	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3083.GIF	480	360	78285	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3084.GIF	480	360	85429	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3085.GIF	480	360	69470	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3086.GIF	480	360	81284	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3087.GIF	480	360	82029	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3088.GIF	480	360	72673	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3089.GIF	480	360	104011	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3090.GIF	480	360	69802	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3091.GIF	480	360	65614	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3092.GIF	480	360	57006	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3093.GIF	480	360	77672	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3094.GIF	480	360	55865	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3095.GIF	480	360	89541	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3096.GIF	480	360	114900	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3097.GIF	480	360	92404	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3098.GIF	480	360	62702	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3099.GIF	480	360	77775	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3100.GIF	480	360	91658	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3101.GIF	480	360	95496	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3102.GIF	480	360	73034	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3103.GIF	480	360	77813	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3104.GIF	480	360	79346	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3105.GIF	480	360	64263	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3106.GIF	480	360	63172	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3107.GIF	480	360	88176	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3108.GIF	480	360	66380	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3109.GIF	480	360	79465	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3110.GIF	480	360	82463	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3111.GIF	480	360	96647	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3112.GIF	480	360	90001	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3113.GIF	480	360	84279	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3114.GIF	480	360	93307	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3115.GIF	480	360	71483	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3116.GIF	480	360	90457	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3117.GIF	480	360	91059	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3118.GIF	480	360	68687	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3119.GIF	480	360	72042	
+exhibits	x carr	Fractint renders of parameter files by another artist	image	1998/FRACTINT 2/CARR/CARR3120.GIF	480	360	84856	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie01 color.jpg	950	697	520022	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie01 embo.jpg	950	697	614888	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie01.jpg	950	697	173499	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie01.psd	950	697	1672145	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie02.psd	950	697	3359650	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie03.psd	950	697	3397938	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie04.psd	950	697	3374030	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie05.psd	950	697	1674737	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie06.psd	950	697	1677874	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie07.psd	950	697	1677874	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donnie_rozen.psd	950	697	3433942	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donniecat.psd	950	697	3338366	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donniegr.psd	950	697	3375008	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donniegr1.psd	950	697	1683594	
+exhibits	x donnie	Donnie contest entries and certificates	image	2001/prizeimag/donniehon.psd	950	697	1700950	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/0.jpg	540	540	28202	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/16.jpg	540	405	116740	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/17.jpg	385	540	89416	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/19.jpg	424	540	105368	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/20.jpg	456	540	169436	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/22.jpg	424	540	83832	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/23.jpg	600	400	179403	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/24.jpg	600	400	160396	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/25.jpg	600	398	162217	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/28.jpg	382	540	173547	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/3.jpg	386	540	94482	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/31.jpg	600	395	59579	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/37.jpg	600	420	141362	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/38.jpg	403	540	108790	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/40.jpg	600	409	80154	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/42.jpg	640	189	103752	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/44.jpg	133	417	53909	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/45.jpg	600	417	176730	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/46.jpg	600	454	193134	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/47.jpg	436	540	199878	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/49.jpg	383	540	119247	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/5.jpg	600	427	93474	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/50.jpg	409	540	106015	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/52.jpg	345	540	120832	
+exhibits	x donnie	Donnie contest entries and certificates	image	2009/donnie09/Desktop-Images/6.jpg	600	525	86962	
+extras	s icons	Icons, buttons and small pictures	image	1995/GDS/GDS.ICO	32	32	766	
+extras	s icons	Icons, buttons and small pictures	image	1998/u-draw51/51MCQUHR.GIF	32	64	382502	
+extras	s icons	Icons, buttons and small pictures	image	3.5 inch disks 1994/3.5 inch floppies/Disk 48/HP1LOGO.JPG	880	200	21635	
+extras	s icons	Icons, buttons and small pictures	image	3.5 inch disks 1994/disk 5/ARCHDOR/DIGLOGO.JPG	600	150	13715	
+extras	s icons	Icons, buttons and small pictures	image	3.5 inch disks 1994/disk 5/ARCHDOR/FORMLOGO.GIF	576	162	4869	
+extras	s icons	Icons, buttons and small pictures	image	3.5 inch disks 1994/disk 5/ARCHDOR/NEWDRLO1.JPG	600	150	16484	
+extras	s logos	MOCA logos and banners	image	2004/da/archer03.psd	240	60	35553	
+extras	s logos	MOCA logos and banners	image	2004/da/archer03_2048.psd	360	90	43159	
+extras	s logos	MOCA logos and banners	image	2004/da/archer03jpg.jpg	360	90	14103	
+extras	s logos	MOCA logos and banners	image	2004/da/archer03sm_2048.psd	270	68	25886	
+extras	s logos	MOCA logos and banners	image	2004/da/archer03sm_480.psd	68	17	8892	
+extras	s logos	MOCA logos and banners	image	2004/da/archer04sm_2048.psd	270	68	32590	
+extras	s logos	MOCA logos and banners	image	2004/da/da02t 1600.jpg	144	36	7324	
+extras	s logos	MOCA logos and banners	image	2004/da/da02t 1600.psd	144	36	16246	
+extras	s logos	MOCA logos and banners	image	2004/da/da02t 2400.psd	72	18	4401	
+extras	s logos	MOCA logos and banners	image	2004/da/da02t 3200.psd	288	72	41076	
+extras	s logos	MOCA logos and banners	image	2004/da/da02t_240W.psd	240	60	33692	
 media	audio	Music	audio	3.5 inch disks 1994/disk 5/MIDI/1NYGREE6.MID			160801	
 media	audio	Music	audio	3.5 inch disks 1994/disk 5/MIDI/2BLECKNE.MID			12359	
 media	audio	Music	audio	3.5 inch disks 1994/disk 5/MIDI/2NYGREE6.MID			120500	
@@ -9165,3 +9406,612 @@ media	audio	Music	audio	3.5 inch disks 1994/disk 5/MIDI/NYGREENB.MID			13067
 media	audio	Music	audio	3.5 inch disks 1994/disk 5/MIDI/PARKSGA2.MID			14729	
 media	audio	Music	audio	3.5 inch disks 1994/disk 5/MIDI/STONERLI.MID			24307	
 media	video	Video	video	2009/donnie09/donnie09slideshow.mov			5714270	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/algomath/branches.jpg	540	405	17496	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/algomath/fractali.vortex.jpg	540	405	40207	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/algomath/growingsymmetryvarlll.jpg	600	600	70487	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/algomath/jadetree2.jpg	480	360	59770	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/algomath/liberaceatpiano.jpg	540	405	22269	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/compdraw/fantawoman4.jpg	450	750	41033	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/compdraw/metalsoul.jpg	404	404	44962	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/compdraw/pink_abstraction.jpg	480	719	33071	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/general/cans.jpg	350	100	7370	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/general/faces.jpg	360	297	42836	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/general/redsquare1.jpg	200	200	5855	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/general/spine11.jpg	300	300	57870	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/general/temblor.jpg	302	90	8570	
+websites	w contest website	The Donnie 2001 contest site	image	website files archive/contest website/photo/ws	432	298	149777	
+websites	w donarcher.com website	donarcher.com	image	website files archive/donarcher.com website/postcardb/images/bb18c.jpg	240	180	11076	
+websites	w donarcher.com website	donarcher.com	image	website files archive/donarcher.com website/postcardb/images/bbtow01.jpg	270	180	15233	
+websites	w donarcher.com website	donarcher.com	image	website files archive/donarcher.com website/postcardb/images/verrbr01.jpg	240	180	8598	
+websites	w misc	Other web files	image	website files archive/Misc/GIFCON/EYES2.JPG	116	30	1815	
+websites	w misc	Other web files	image	website files archive/Misc/GIFCON/EYES4.JPG	116	30	1749	
+websites	w misc	Other web files	image	website files archive/Misc/moca98/gif/METACOLD.GIF	1024	768	158623	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/BACON.JPG	640	480	109468	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/CARLSON/INTHEWOO.GIF	335	432	141747	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/FLESH.JPG	1024	768	488848	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/GIF/03JAN013.GIF	309	239	51879	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/GIF/13APR021.GIF	320	240	72466	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/GIF/19JAN026.GIF	320	240	54575	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/GIF/VANGO2~3.GIF	320	240	82238	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/GREMP.JPG	681	768	258358	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/HEAD98A.JPG	580	200	14969	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/HEAD98B.JPG	580	200	17113	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/HEAD99B.JPG	580	200	16117	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/ICARDO/ARCCOM.JPG	289	412	127966	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/ICARDO/VIRTUELW.JPG	392	442	224563	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/LES/G5_08_34.GIF	1024	768	588564	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/MANFRED/00017JN0.GIF	1024	768	213382	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/MANFRED/0001J33.GIF	1024	768	148916	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/MANFRED/000BETAI.GIF	1024	768	249662	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/MANFRED/000JAN04.GIF	1024	768	198677	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/MANFRED/00DEZ035.GIF	1024	768	59104	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/MANFRED/00VAN296.GIF	1024	768	331708	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/MOCALOG1.JPG	600	150	10748	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/SOFIA/CHRME05.JPG	480	317	26122	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/SOFIA/CHRME1A.JPG	480	343	38200	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/SOFIA/CHRME9T.JPG	480	347	51062	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/SOFIA/FRACNEW9.JPG	480	334	63410	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/SOFIA/PIPES10Z.JPG	480	327	34584	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/SOFIA/PIPES11C.JPG	480	295	32932	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/SOFIA/REDSLS01.JPG	480	346	18403	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/WRIGHT/BBLIGHT.JPG	800	600	247429	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/WRIGHT/BULRUSH.JPG	800	600	249695	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/WRIGHT/PTROPHY.JPG	1024	768	274393	
+websites	w misc	Other web files	image	website files archive/Misc/MOCA99/YELLOWBU.JPG	639	640	51777	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ISEN.GIF	288	27	1824	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ISEO.GIF	324	42	2568	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ISJE.JPG	1023	44	2104	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ISJF.GIF	165	43	2562	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ISJG.GIF	283	42	4322	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ISJI.GIF	23	18	940	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ISJJ.GIF	115	61	3824	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITB3.GIF	230	33	2002	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITG6.GIF	208	181	8892	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITG7.GIF	493	65	5106	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITG8.GIF	187	236	27203	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITGL.GIF	182	51	2706	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITGP.GIF	203	49	2637	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITGS.GIF	98	37	1765	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITGT.GIF	156	146	14706	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITGV.GIF	448	50	4269	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITH1.GIF	88	62	1305	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITH6.GIF	180	146	18154	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITHT.JPG	191	166	6106	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITHU.JPG	220	157	9999	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITHV.JPG	200	200	12198	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITI0.JPG	200	148	8388	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITMD.GIF	468	48	12859	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITME.JPG	288	48	6616	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITMF.JPG	148	48	7189	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITMH.JPG	216	40	15703	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITMT.GIF	115	61	4078	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITMU.GIF	88	31	1444	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITN4.GIF	310	48	8420	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITN6.GIF	896	352	2027	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITNA.GIF	229	71	5689	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITNF.GIF	418	52	12257	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITNH.JPG	189	71	3263	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITNO.JPG	99	71	3551	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITQM.GIF	14	14	929	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITQR.GIF	135	17	1410	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITQS.GIF	496	186	9994	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITQT.GIF	255	52	7763	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6ITQU.GIF	228	53	2365	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0JV.GIF	277	88	11918	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0K3.GIF	64	64	2274	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0K4.GIF	24	300	3468	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0K9.GIF	95	40	3995	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0KA.GIF	556	10	4441	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0KD.GIF	143	30	1731	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LB.GIF	89	67	1677	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LC.GIF	87	67	1462	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LD.GIF	84	67	1781	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LE.JPE	256	300	27500	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LF.GIF	76	67	1471	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LG.GIF	87	67	1805	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LH.GIF	79	68	1876	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LJ.GIF	64	65	2758	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LK.GIF	72	69	2934	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LN.GIF	100	101	6492	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0LO.JPE	100	80	10606	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0MJ.GIF	364	53	1563	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0MK.GIF	75	66	1436	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0OK.GIF	37	33	567	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0OO.GIF	365	54	3231	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0PM.GIF	84	50	694	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0PN.GIF	504	49	2066	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0PO.GIF	84	50	736	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0PP.GIF	84	49	770	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0PQ.JPE	146	227	22198	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0PR.GIF	84	50	796	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0QQ.JPE	300	300	33939	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0T4.GIF	504	49	2411	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J0T5.JPE	250	223	18911	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J13V.JPE	300	300	38264	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J14T.GIF	86	35	1372	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J14U.GIF	86	35	1271	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J14V.GIF	504	49	2365	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J150.JPE	250	200	20328	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2ND.GIF	108	110	13905	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2NE.JPG	180	144	3897	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2OJ.JPG	200	200	6656	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2ON.JPG	90	60	3515	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2OO.GIF	200	36	9295	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2OP.GIF	75	25	3221	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2RJ.JPG	360	108	11875	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2S7.GIF	600	15	2448	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2S8.GIF	1	1	49	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2S9.GIF	60	60	556	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2SA.GIF	420	60	5997	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2SB.GIF	120	60	3220	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2TF.GIF	200	150	5168	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2TL.JPG	199	273	6498	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2TM.JPG	312	438	9712	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2TN.JPG	447	324	15304	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J2U0.JPG	142	240	6209	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J304.GIF	258	400	51432	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J305.GIF	46	100	1621	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J30A.GIF	226	400	59913	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J333.JPG	348	489	21352	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J629.GIF	364	53	3756	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J635.JPE	300	300	40733	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J651.GIF	504	49	1094	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J652.JPE	250	188	10440	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6CR.JPE	250	248	14625	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6ES.JPE	250	188	7893	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6HG.JPE	250	253	24070	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6MA.GIF	1130	6	928	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6MB.GIF	176	159	8037	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6MC.GIF	194	294	51373	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6MH.GIF	17	16	943	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6MK.GIF	30	15	905	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6ML.GIF	100	40	2902	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6MM.GIF	185	175	15074	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J6MR.GIF	100	40	2835	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J72E.GIF	180	80	3063	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J72G.GIF	32	12	2689	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J72H.GIF	82	82	2439	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6J72J.JPG	216	88	4385	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2K8.GIF	52	30	436	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2KO.JPG	169	163	4109	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2KQ.GIF	80	29	137	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2KR.GIF	433	60	5905	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2KU.GIF	259	32	2326	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2LB.JPG	50	50	501	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2LE.GIF	600	50	7970	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2LF.GIF	95	95	3975	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2M0.GIF	349	78	6703	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2RA.GIF	495	121	14987	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2RB.GIF	286	75	5704	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2RC.GIF	323	76	6869	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2RD.JPG	230	68	16022	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2RN.GIF	373	77	7169	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2RP.GIF	100	219	4060	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2SA.GIF	80	109	4079	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2SB.GIF	622	12	3623	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2SC.GIF	154	72	6032	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2SF.GIF	60	60	1807	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2SH.GIF	56	57	634	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O2SJ.GIF	73	65	746	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O37J.GIF	210	20	430	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O37M.GIF	126	13	201	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O37N.GIF	150	20	2703	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O37O.GIF	150	20	952	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O37P.GIF	84	9	132	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3GF.GIF	24	24	968	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LL.GIF	103	21	247	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LM.GIF	81	21	200	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LN.GIF	68	21	188	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LO.GIF	74	21	996	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LP.GIF	78	21	193	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LQ.GIF	91	21	388	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LR.GIF	89	79	1433	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LS.GIF	151	79	3476	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LT.GIF	151	28	1175	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LU.GIF	151	33	1362	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3LV.GIF	49	21	63	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M0.GIF	230	44	1862	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M1.GIF	32	30	938	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M2.GIF	230	21	950	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M3.GIF	151	33	1301	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M4.GIF	55	21	163	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M5.GIF	43	30	955	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M6.GIF	3	3	42	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M7.GIF	66	30	1086	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M8.GIF	79	30	1182	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3M9.GIF	151	79	5816	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3MA.GIF	3	2	809	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TB.GIF	74	21	156	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TC.GIF	78	21	157	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TE.GIF	91	21	366	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TF.GIF	55	21	128	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TG.GIF	103	21	211	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TH.GIF	81	21	165	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TI.GIF	68	21	151	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TJ.GIF	1	1	44	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3TK.GIF	88	31	9132	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3UU.GIF	400	8	2363	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3UV.GIF	16	16	151	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3V0.GIF	197	41	4330	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O3V1.GIF	16	16	123	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O401.GIF	400	8	1320	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O402.GIF	16	16	120	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O467.GIF	660	70	14886	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O468.GIF	600	40	5024	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O46K.GIF	60	60	4500	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O46N.GIF	700	13	7087	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49H.GIF	233	201	3094	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49I.GIF	49	15	1060	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49J.GIF	62	15	1160	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49K.GIF	95	15	1292	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49L.GIF	73	16	1228	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49M.GIF	137	15	1478	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49N.GIF	70	15	1195	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O49P.GIF	70	64	2125	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AI.GIF	49	15	1063	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AJ.GIF	95	15	1316	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AK.JPG	70	50	2413	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AL.JPG	114	50	4554	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AM.JPG	70	50	1204	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AN.JPG	70	50	2042	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AO.JPG	70	50	2373	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6O4AR.JPG	70	50	2144	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6OTKT.GIF	144	216	2624	
+websites	w misc	Other web files	image	website files archive/Misc/NETSCAPE/CACHE/M0Q6OTKU.GIF	88	31	14942	
+websites	w misc	Other web files	image	website files archive/Misc/NETSTEMP/SETUP.BMP	204	310	32360	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/DISKEDIT.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/DISKREET.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/FILEFIND.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/FILEFIX.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/NCD.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/NDD.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/NDOS.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/NORTON.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/PETER.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/SFORMAT.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/NORTON/SYSINFO.ICO	32	32	766	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/AREALIT1.GIF	320	200	15643	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/AREALIT3.GIF	320	200	15114	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/ATMOS1.GIF	320	200	25818	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/ATMOS2.GIF	320	200	19958	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/ATMOS3.GIF	320	200	31314	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/ATMOS4.GIF	320	200	17144	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/ATMOS5.GIF	320	200	19299	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/ATTENUA1.GIF	320	200	16225	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA1A.GIF	320	200	19338	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA1B.GIF	320	200	20357	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA1C.GIF	320	200	22271	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA1D.GIF	320	200	24591	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA1E.GIF	320	200	15047	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA1F.GIF	320	200	17058	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA3A.GIF	320	200	21217	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA3B.GIF	320	200	15909	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA3C.GIF	320	200	6762	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CAMERA3D.GIF	320	200	13628	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CHARS.GIF	320	200	26766	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CLOUD.GIF	320	200	3720	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/CLOUD2.GIF	320	200	23461	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/COLORS.GIF	320	200	37828	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/DUST.GIF	320	200	6983	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/EMIT1.GIF	320	200	20885	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/EMIT2.GIF	320	200	20123	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/EMITTING.GIF	320	200	6465	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/FOCALB1.GIF	320	200	29107	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/FOG_F.GIF	320	200	13940	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/FOG_STD.GIF	320	200	14275	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/FOGLAYR.GIF	320	200	8482	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/FOGLYR2.GIF	320	200	13005	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/GLOW.TGA	320	200	50898	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/HFIELD.GIF	320	200	11122	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/HOLLOW1.GIF	320	200	17866	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/HOLLOW2.GIF	320	200	19423	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/HOLLOW3.GIF	320	200	18558	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/NORMAL.GIF	320	200	22533	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/NUFOG2.GIF	320	200	8220	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/PIGMENT.GIF	320	200	29253	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/PRIMITIV.GIF	320	200	19286	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/RAINBOW1.GIF	320	200	18253	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/SHAPES.GIF	320	200	26848	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/SHAPES2.GIF	320	200	9209	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/SKYSPH1.GIF	320	200	5084	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/SKYSPH2.GIF	320	200	20211	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/TEXTURE1.GIF	320	200	36569	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/TEXTURE2.GIF	320	200	30082	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/TEXTURE3.GIF	320	200	35226	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/TEXTURE4.GIF	320	200	43370	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/TEXTURE5.GIF	320	200	42671	
+websites	w misc	Other web files	image	website files archive/Misc/POV/ALLSCENE/TEXTURE6.GIF	320	200	28743	
+websites	w misc	Other web files	image	website files archive/Misc/POV/BEETHOVA.TGA	160	120	57618	
+websites	w misc	Other web files	image	website files archive/Misc/POV/DASCN/FRC209V2.GIF	1024	768	399309	
+websites	w misc	Other web files	image	website files archive/Misc/POV/DASCN/J.TGA	160	120	57618	
+websites	w misc	Other web files	image	website files archive/Misc/POV/INCLUDE/BUMPMAP_.GIF	320	200	29080	
+websites	w misc	Other web files	image	website files archive/Misc/POV/INCLUDE/FRACT003.GIF	320	200	9895	
+websites	w misc	Other web files	image	website files archive/Misc/POV/INCLUDE/MTMAND.POT	320	120	42207	
+websites	w misc	Other web files	image	website files archive/Misc/POV/INCLUDE/MTMANDJ.GIF	320	200	8315	
+websites	w misc	Other web files	image	website files archive/Misc/POV/INCLUDE/PLASMA2.GIF	100	100	8552	
+websites	w misc	Other web files	image	website files archive/Misc/POV/INCLUDE/POVMAP.GIF	320	200	2358	
+websites	w misc	Other web files	image	website files archive/Misc/POV/INCLUDE/TEST.GIF	320	200	5080	
+websites	w misc	Other web files	image	website files archive/Misc/POV/J.TGA	200	150	90018	
+websites	w misc	Other web files	image	website files archive/Misc/POV/POVSCN/LEVEL3/DRUMS2/REDNEWT.GIF	320	200	41268	
+websites	w misc	Other web files	image	website files archive/Misc/POV/POVSCN/LEVEL3/FISH13/FINSKIN2.GIF	640	482	115747	
+websites	w misc	Other web files	image	website files archive/Misc/POV/POVSCN/LEVEL3/FISH13/FISHEYE.GIF	640	480	8449	
+websites	w misc	Other web files	image	website files archive/Misc/POV/POVSCN/LEVEL3/IONIC5/CONGO4.GIF	800	600	26973	
+websites	w misc	Other web files	image	website files archive/Misc/POV/POVSCN/LEVEL3/PENCIL/PENCIL_.GIF	320	200	1115	
+websites	w misc	Other web files	image	website files archive/Misc/SCSI/3RDPARTY.ICO	64	64	2686	
+websites	w misc	Other web files	image	website files archive/Misc/SCSI/PRESCAN.BMP	408	528	216526	
+websites	w misc	Other web files	image	website files archive/Misc/SCSI/SCSITUTR.ICO	64	64	2686	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/artcall.jpg	160	90	10492	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/audre/wallofsouls.jpg	500	530	128353	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/back.gif	50	45	1091	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/back.jpg	60	60	2271	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/bavari/corvus.jpg	699	451	37171	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/bavari/giardel1.jpg	700	379	57513	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_about_up.gif	85	20	340	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_comment.gif	80	22	410	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_comment_over.gif	80	22	457	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_editorial.gif	80	22	369	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_editorial_over.gif	80	22	404	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_guestbook.gif	80	22	444	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_guestbook_over.gif	80	22	491	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_home.gif	80	22	286	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_home_over.gif	80	22	324	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_mocanet.gif	80	22	363	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_mocanet_over.gif	80	22	410	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_submit.gif	80	22	312	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_submit_over.gif	80	22	359	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_winners.gif	80	22	343	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/but_winners_over.gif	80	22	382	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_about.gif	80	21	299	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_about.jpg	80	20	3659	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_contact.jpg	80	20	3491	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_donniewin02.jpg	80	20	4180	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_editorial.gif	80	21	370	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_editorial.jpg	80	20	3478	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_guestbook.gif	80	20	438	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_guestbook.jpg	80	20	3495	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_mocanet.gif	80	21	372	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_mocanet.jpg	80	20	3652	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_personal.gif	80	21	376	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_personal.jpg	80	20	3554	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_submit.gif	80	21	307	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_submit.jpg	80	20	3349	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_thedonnie.jpg	80	20	4209	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_win2003.gif	88	21	428	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/butt_win2003.jpg	80	20	10643	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/ceramlink1.gif	180	60	3842	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/comments01/image004/thoughts.jpg	500	341	90840	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/damnengine/whorse.jpg	540	540	40250	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/ellis/brokenhome.jpg	450	297	48099	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/enterbutton.jpg	180	80	9524	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/grossm/3.jpg	600	375	43995	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/benichou_65/childhood.jpg	500	409	64137	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/benichou_65/elegance.jpg	480	393	91080	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/benichou_65/thewarisover.jpg	500	357	94715	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/apple.jpg	496	455	48824	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/badday.jpg	459	600	57778	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/egg.jpg	600	428	94554	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/floating_tree.jpg	576	384	58468	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/hands.jpg	600	400	64817	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/piramid_wood.jpg	600	444	147656	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/son.jpg	600	434	48296	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/dukinas_61/window.jpg	600	434	54159	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/farias_54/hope.jpg	453	464	76165	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/farias_54/mogliches.jpg	360	417	38463	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/farias_54/prith.jpg	377	640	39692	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/farias_54/tuntun.jpg	540	540	63666	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/farias_54/uns.jpg	431	245	30341	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/halme_57/he_who_sought_the_fire.jpg	722	1000	55296	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/jacobs_mondriansseduction.jpg	506	500	35827	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/makin_67/epiphytes.jpg	540	405	63423	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/makin_67/futurefuchsia.jpg	320	640	47528	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/makin_67/relic.jpg	540	405	42864	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/makin_67/thefarside.jpg	540	405	69274	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/makin_67/underscrutiny.jpg	540	405	86868	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/spagnollo_59/Alegria.jpg	650	460	41859	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/spagnollo_59/Angustia.jpg	424	600	43596	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/spagnollo_59/Laguna.jpg	650	460	62797	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/spagnollo_59/Origene.jpg	424	600	45668	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guest/spagnollo_59/X3.jpg	424	600	39702	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/post_button_bold.gif	25	24	543	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/post_button_italic.gif	25	24	405	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/post_button_smiley.gif	25	24	579	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/post_button_underline.gif	25	24	425	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley1.gif	17	17	501	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley10.gif	17	17	365	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley11.gif	17	17	397	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley12.gif	17	17	478	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley13.gif	17	17	591	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley14.gif	17	17	489	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley15.gif	17	17	505	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley16.gif	17	17	462	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley2.gif	17	17	482	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley3.gif	17	17	593	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley4.gif	17	17	497	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley5.gif	17	17	498	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley6.gif	17	17	497	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley7.gif	17	17	490	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley8.gif	17	17	530	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/smiley9.gif	17	17	746	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/web_wiz_guestbook.gif	284	66	5118	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/guestbook/guestbook_images/web_wiz_guide.gif	100	30	10374	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/head99n.jpg	586	120	12385	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/ho/body&soul.jpg	349	504	39584	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image001/bigez2.jpg	300	264	103300	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image002/evergrowing_thoughts_500b.jpg	500	667	61706	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image003/paintedINblue.jpg	500	376	87769	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image005/under_skin.jpg	490	368	46952	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image006/Drag Queen's Dress Code.jpg	364	490	54668	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image007/horseplay.jpg	500	225	19723	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image008/dance.jpg	375	500	83003	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image009/evocation.jpg	500	408	40078	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image010/Geishas.jpg	364	500	58611	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image011/good_intent.jpg	294	182	30379	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image012/crepuscular.jpg	500	399	30270	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image013/tara1b.jpg	490	351	76685	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image014/surreality.jpg	368	490	69306	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image016/kand_style.jpg	325	450	39771	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image017/youdont.jpg	280	266	23649	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image018/tears.jpg	375	500	43117	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image019/04.night.jpg	500	375	32606	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image020/Sept11.jpg	355	500	91545	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image021/nympho8.jpg	224	279	19400	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image022/silence.jpg	313	500	37692	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image023/ochild.jpg	415	500	29626	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image024/flamingo.jpg	364	500	80384	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image025/seer.jpg	196	310	29548	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image026/conc_gardens.jpg	409	500	56293	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image027/wave.jpg	490	326	56483	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image028/Friendship.jpg	500	375	43857	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image029/theend.jpg	500	382	57251	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image030/thoughts.jpg	319	480	33915	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image031/flowers.jpg	331	385	51040	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image032/wind.jpg	500	329	20767	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image033/tower.jpg	375	500	55661	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image034/Embrace.jpg	406	500	59342	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image035/buds.jpg	500	375	47817	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image036/starvation.jpg	500	432	47478	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image037/zuni.jpg	500	357	73420	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image038/Lamp.jpg	386	500	38350	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image039/demon.jpg	490	340	36335	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image040/rjk038.jpg	500	500	45124	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image041/PenKD007S.jpg	500	500	71193	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image042/soldiers.jpg	500	244	31306	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image043/big02.jpg	346	500	40761	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image044/elements.jpg	500	500	54523	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image045/Crateras.jpg	354	500	59525	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image046/dogshow.jpg	256	360	13111	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image047/passionnights.jpg	432	288	14165	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image048/Insomnie.jpg	500	485	50564	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image049/pointofview.jpg	482	349	17197	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image050/elecr.jpg	333	500	41867	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image051/drapery.jpg	490	352	57001	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image052/energy.jpg	534	374	24252	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image053/violin.jpg	500	333	32766	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image054/20030108a.jpg	500	332	32492	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image055/mocahieroglyph.jpg	500	265	30771	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image056/post_non.jpg	500	471	39090	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image057/montag.jpg	374	500	36240	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image058/ufr0378.jpg	500	500	37810	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image059/m4.jpg	500	291	33314	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image061/rossoblu.jpg	500	375	97095	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image063/still_life.jpg	490	368	14267	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image064/ilivehere.jpg	466	500	64588	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image065/ivy.jpg	341	500	56263	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image066/chaos.jpg	500	286	56312	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image067/views.jpg	450	309	52394	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image068/eyeofthestorm.jpg	500	348	82099	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image069/untitled2.jpg	337	500	77261	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image070/ki.jpg	500	349	38140	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image071/still_life.jpg	290	500	20689	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image072/Intermezzo.jpg	382	500	58113	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image073/naturwesen.jpg	333	500	90028	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image074/redbirds.jpg	500	375	72539	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image075/untitled.jpg	437	567	33413	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image076/dragons_nest.jpg	500	333	25695	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image077/check.jpg	450	219	47685	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image078/hooks.jpg	500	498	63890	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image078/water_cycle.jpg	500	463	48981	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image079/odessa.jpg	450	301	13280	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image080/american.jpg	362	500	67113	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image081/Chambered_Stairs.jpg	500	500	50845	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image082/dreamxix.jpg	354	500	62949	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image083/untitled.jpg	450	450	20491	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image084/191hh.jpg	526	412	12348	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image084/210mm.jpg	540	393	15502	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image085/disturbed_tiles.jpg	500	500	66084	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image086/untitled.jpg	500	400	13539	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image086/untitled2.jpg	500	294	21719	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image087/Papeles3.jpg	500	332	19775	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image088/woosh.jpg	500	375	12730	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image089/reverence.jpg	500	408	25131	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image090/secretmirror.jpg	500	375	26561	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image091/voices.jpg	500	500	43064	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image092/CounterpartInMind.jpg	361	500	28556	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image093/outpost.jpg	432	518	68868	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image094/harbour_blues.jpg	339	500	55175	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image094/Obsession_Out.jpg	500	355	25778	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image095/lost_souls.jpg	500	373	65222	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image095/soul_gleaning.jpg	500	316	55461	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image096/kan_bin.jpg	500	392	38439	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image096/thang.jpg	500	300	33858	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image097/roentgens_dream.jpg	500	426	33930	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image098/business.jpg	364	500	70138	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofday/image099/Swing.jpg	500	349	44709	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofdaylogo.gif	240	40	658	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/imageofdaylogo140x40.gif	140	40	1425	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/atinfinitysedge_bsmith.jpg	540	400	28948	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/chambre_unzy.jpg	540	405	35551	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/dinosaur.jpg	512	340	31785	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/enchntmt.jpg	480	320	26771	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/etherealmoment_mn.jpg	500	712	64680	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/falls1_jal.jpg	504	509	21392	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/father.jpg	540	417	61610	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/firstphase_turstig.jpg	432	432	39695	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/Fraliens1.jpg	480	370	33460	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/galtwo_wilby.jpg	540	377	46762	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/gather1_tonys.jpg	540	338	48067	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/harvest.jpg	540	417	77426	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/indianwoman1_lall.jpg	540	540	65797	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/indianwoman2_lall.jpg	540	540	56277	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/indianwoman3_lall.jpg	540	540	55291	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/infinity_mn.jpg	500	855	60091	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/mahogany.jpg	347	520	29230	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/mandala.jpg	540	417	70639	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/monochromedove_bsmith.jpg	540	299	27581	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/nuptial_unzy.jpg	445	536	35601	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/paradise.jpg	600	400	41376	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/paradox.jpg	540	417	67340	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/People_Mush.jpg	413	350	39525	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/photo4.jpg	616	440	39055	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/secondphase_turstig.jpg	432	432	51702	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/sleepingbeauty.jpg	540	387	20064	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/space_unzy.jpg	540	514	29177	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/them1_jal.jpg	402	528	37281	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/thirdphase_turstig.jpg	432	432	49593	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/transvisiblepresence_mn.jpg	520	767	55543	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/two_owls.jpg	550	499	35851	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/wwf.jpg	576	375	96483	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/JPG/yellow1_jal.jpg	423	576	49487	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kss/kss_neuropersistance.jpg	800	600	76273	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kss/kss_pirate.jpg	640	512	55973	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kss/kss_spleenetideal.jpg	540	405	37332	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kss/kss_tatufabinumix.jpg	200	400	13968	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kss/kss_thedark.jpg	640	512	56823	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kss/kss_thief.jpg	403	498	75870	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kuhlmann/meltingpot.jpg	500	379	74982	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/kuhlmann/sunnyday.jpg	500	359	66360	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/mfoot_buts/mfoot_first.jpg	62	20	901	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/mfoot_buts/mfoot_prev_blank.jpg	86	20	537	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/mocaanima3.gif	600	150	65069	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/mocaheader600x20.jpg	600	20	12794	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/mocalog3.jpg	708	180	24604	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/mocaloglb2.gif	600	150	5395	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/mocaloglb200.gif	200	75	2587	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/new.jpg	54	18	5686	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/newmedia/bresciani/bussolaxx.gif	260	500	148106	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/newmedia/bresciani/elastico.gif	150	200	11386	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/newmedia/bresciani/santosss.gif	200	150	37710	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/newmedia/bresciani/trottocoppaw.gif	232	500	277608	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/next.gif	50	45	1091	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/next.JPG	30	30	5735	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/parke/Taupensky.jpg	500	500	72589	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/pianistv3/pianistv3/pianistmoca/entrancemoca.jpg	777	477	48950	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/pianistv3/pianistv3/pianistmoca/square.gif	14	14	77	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/rateart.gif	70	28	460	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/sopermocalogo.jpg	140	50	16041	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/starratehead1.jpg	480	32	6884	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/statcountex/digitalartlink.gif	90	30	3493	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/statcountex/dr.gif	10	8	49	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/sva/970717_01.jpg	288	480	42107	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/sva/labyrinths of love.jpg	540	720	61684	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/sva/precision solutions.jpg	402	307	20547	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/sva/second age.jpg	480	360	16604	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/sva/the dancers.jpg	248	310	17382	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/tanglweb.jpg	500	359	157742	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/view02butt.jpg	180	60	6432	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/viewbutton.jpg	180	80	18664	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/viewdonn.jpg	160	90	10422	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/vilot/minter.jpg	499	553	53984	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/win03button.jpg	180	80	19019	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/winners/5AQ36.jpg	480	526	73433	
+websites	w moca website	Old moca.virtual.museum pages	image	website files archive/moca website/winners/home.jpg	70	28	1632	

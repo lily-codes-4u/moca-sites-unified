@@ -60,6 +60,16 @@ Create the records as **DNS only** (grey cloud) first, so GitHub can check the d
    python3 tools/dac_media.py --bucket moca-media --root "<path to Don Archer Collection>" \
        --out ~/Code/dac-media-variants tools/dac-media-*.tsv
    ```
+   Four CorelDraw pictures are shown from PNG conversions (LibreOffice) kept in `~/Code/dac-converted`, listed in `tools/dac-converted.tsv`:
+   ```sh
+   python3 tools/dac_media.py --bucket moca-media --root ~/Code/dac-converted --out ~/Code/dac-media-variants tools/dac-converted.tsv
+   ```
+   Every other file of the collection (duplicate copies, damaged files, private pictures, documents, MIDI, fractal parameter files,
+   software) is stored on R2 as a backup and shown on no page, from `tools/dac-backup.tsv`. With this, every file of the collection is on R2:
+   ```sh
+   python3 tools/dac_media.py --bucket moca-media --no-variants --root "<path to Don Archer Collection>" \
+       --out ~/Code/dac-media-variants tools/dac-backup.tsv
+   ```
 
 ## 4. Old domains and old links
 

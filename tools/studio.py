@@ -15,6 +15,12 @@ and series it is shown under and a caption. It is made from the collection surve
 which also writes tools/dac-media-studio.tsv (the upload map). The site build (hubs.py) calls
 build() to write the pages; they need nothing else.
 
+December 2026: every picture of the collection that the site did not show in any form (or showed only
+smaller) was added to studio_data.tsv and dac-media-studio.tsv: Don's own work in its year, and three
+sections after the years for pictures from his copies of the old websites ("websites"), other artists'
+work from MOCA's exhibits and contests ("exhibits"), and logos and icons ("extras"). Running prepare
+again would drop those rows: re-add them from git history if you do.
+
 Privacy: U-DRAW fractals (and a few similar sets) were named after the people they were made
 for. Captions, alt text, titles and search entries never use file names, only the series name
 and a running image number; the only captions taken from Don's old pages are series titles such as
@@ -41,8 +47,18 @@ PER_PAGE = 120
 NAME = "Don Archer Studio Archive"
 SECTION = (NAME, "c5", "/studio/")
 COLS = ["section", "group", "label", "kind", "source", "width", "height", "bytes", "caption"]
-SECTION_TEXT = {"disks": "3.5-inch disks, 1994", "backups": "studio backups"}
-SECTION_SLUG = {"disks": "floppy-disks", "backups": "backups"}
+SECTION_TEXT = {"disks": "3.5-inch disks, 1994", "backups": "studio backups", "websites": "copies of the old websites",
+                "exhibits": "MOCA exhibits by other artists", "extras": "logos, icons and small pictures"}
+SECTION_SLUG = {"disks": "floppy-disks", "backups": "backups", "websites": "old-websites", "exhibits": "other-artists",
+                "extras": "logos-and-icons"}
+# Sections after the years, in this order, with the sentence that opens their pages.
+EXTRA_SECTIONS = ["disks", "backups", "websites", "exhibits", "extras"]
+SECTION_INTRO = {
+    "websites": "{n} pictures from Don Archer's own copies of the old MOCA and donarcher.com websites that no other page of the site shows",
+    "exhibits": "{n} works by other artists that Don Archer kept from MOCA's exhibits and contests (the 1995 exhibits, the 1998 web "
+                "exhibits, Donnie contest entries and Fractint renders of another artist's parameter files)",
+    "extras": "{n} MOCA logos, banners, icons and small pictures from Don Archer's folders",
+}
 
 
 def key_of(source):
@@ -272,7 +288,8 @@ def media_info(r):
 
 
 def section_title(sec):
-    return {"disks": "3.5-inch disks", "backups": "Studio backups"}.get(sec, sec)
+    return {"disks": "3.5-inch disks", "backups": "Studio backups", "websites": "Old websites", "exhibits": "Other artists",
+            "extras": "Logos and icons"}.get(sec, sec)
 
 
 def section_url(sec, page=1):
@@ -343,7 +360,7 @@ def build(write, site_url, data=DATA):
     by_sec = defaultdict(list)
     for r in rows:
         by_sec[r["section"]].append(r)
-    order = sorted((s for s in by_sec if s.isdigit()), key=int) + [s for s in ("disks", "backups") if s in by_sec]
+    order = sorted((s for s in by_sec if s.isdigit()), key=int) + [s for s in EXTRA_SECTIONS if s in by_sec]
     pages_out, cards, sec_pages = [], [], {}
     # group and number the pictures of each section
     for sec in order:
@@ -372,8 +389,8 @@ def build(write, site_url, data=DATA):
             url = section_url(sec, pi)
             title = f"Don Archer · {title0}" if pi == 1 else f"Don Archer · {title0} · page {pi}"
             n_here = sum(len(rs) for _, rs, _ in pg)
-            intro = (f"{total:,} works from Don Archer's {E(where)} folders"
-                     if sec.isdigit() else f"{total:,} works from Don Archer's {E(where)}")
+            intro = (f"{total:,} works from Don Archer's {E(where)} folders" if sec.isdigit() else
+                     E(SECTION_INTRO[sec].format(n=f"{total:,}")) if sec in SECTION_INTRO else f"{total:,} works from Don Archer's {E(where)}")
             intro += f", in {len(groups)} series." if len(groups) > 1 else "."
             if len(pages) > 1:
                 intro += f" Page {pi} of {len(pages)}."
@@ -413,6 +430,8 @@ def build(write, site_url, data=DATA):
             desc = (f"Don Archer's computer art from {where}: {total:,} works"
                     + (f" in {len(groups)} series" if len(groups) > 1 else "")
                     + f", from the studio folders he kept." + (f" Page {pi} of {len(pages)}." if len(pages) > 1 else ""))
+            if sec in SECTION_INTRO:
+                desc = SECTION_INTRO[sec].format(n=f"{total:,}") + "." + (f" Page {pi} of {len(pages)}." if len(pages) > 1 else "")
             write(url, T.page(title=title, url=url, section=SECTION, body=body, desc=desc, site_url=site_url,
                               og_image=media_url(og["key"], max(media[og["key"]]["variants"], key=int)), scripts=["/assets/gallery.js"]))
             pages_out.append({"path": "studio" + url[len("/studio"):], "url": url, "title": title, "section": NAME, "images": [],
@@ -467,10 +486,11 @@ def build(write, site_url, data=DATA):
             f'<p>Most of the pictures from 1996 to 2001 are U-DRAW fractals. Visitors to Don Archer\'s website typed a few words into '
             f'his U-DRAW program, which drew a fractal from them; each picture was named for the person who made it, so here they are '
             f'shown by set and number only.</p>'
-            f'<p>Works the museum already shows are not repeated here: see <a href="/adon/abase.html">Don Archer\'s collection</a> and '
-            f'<a href="/ai.html">his AI art</a>.</p></div>'
+            f'<p>Works the museum already shows are not repeated here, except where his folders hold a larger original: see '
+            f'<a href="/adon/abase.html">Don Archer\'s collection</a> and <a href="/ai.html">his AI art</a>. The last sections hold '
+            f'the pictures from his copies of the old websites, other artists\' work from MOCA\'s exhibits, and logos and icons.</p></div>'
             f'<h2 class="sec">By year</h2><div class="cards">{"".join(yr_cards)}</div>'
-            + (f'<h2 class="sec">Disks, music and video</h2><div class="cards">{"".join(other_cards)}</div>' if other_cards else ""))
+            + (f'<h2 class="sec">Disks, websites, other artists, music and video</h2><div class="cards">{"".join(other_cards)}</div>' if other_cards else ""))
     hub_thumb = good_thumb([r for r in rows if r["section"] in years[:4]]) or good_thumb(rows)
     write("/studio/", T.page(title=NAME, url="/studio/", section=("Collection", "c1", "/collection.html"), body=body, site_url=site_url,
                              og_image=media_url(hub_thumb["key"], max(media[hub_thumb["key"]]["variants"], key=int)) if hub_thumb else None,
